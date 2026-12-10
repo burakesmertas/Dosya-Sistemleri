@@ -31,12 +31,12 @@ WSL2 üzerinde Ubuntu dağıtımının durumu ve sürümü doğrulanarak test or
 #### Adım 2: Gerekli Paketlerin Kontrolü
 Sanal disklerin biçimlendirilmesi ve süre ölçümleri için `dosfstools`, `ntfs-3g`, `e2fsprogs` ve `bc` paketlerinin kurulu ve güncel olduğu kontrol edildi.
 
-![Adım 2 - Gerekli Paketlerin Kontrolü](adim2.png)
+![Adım 2 - Gerekli Paketlerin Kontrolü](örnek2.png)
 
 #### Adım 3: Sanal Disklerin Oluşturulması ve Karşılaştırma Testleri
 `run_tests.sh` betiği ile 1000 küçük dosya ve 4.2 GB büyük dosya üretildi; 5 GB'lık sanal disk imajları oluşturularak bağlandı ve üç dosya sistemi üzerinde testler çalıştırıldı.
 
-![Adım 3 - Test Süreci ve Çıktıları](adim3.png)
+![Adım 3 - Test Süreci ve Çıktıları](örnek3.png)
 
 * **1000 Küçük Dosya Yazma Süresi:** **ext4** (`0.4166 sn`) en kısa süreyi elde ederken, **FAT32** (`0.6644 sn`) ve **NTFS** (`0.6760 sn`) birbirine yakın değerler verdi.
 * **4.2 GB Büyük Dosya Yazma Süresi:** **FAT32**, 4 GiB dosya boyutu sınırı nedeniyle `File too large` hatasıyla **başarısız** oldu. **ext4** (`31.0748 sn`) dosyayı başarıyla yazarken, **NTFS** (`116.4497 sn`) sanal imaj/katman yapısına bağlı olarak daha uzun sürede tamamladı.
@@ -44,7 +44,7 @@ Sanal disklerin biçimlendirilmesi ve süre ölçümleri için `dosfstools`, `nt
 #### Adım 4: Testlerin Tamamlanması ve Sonuçların Kaydedilmesi
 Test süreci tamamlandı, bağlanan sanal diskler ayrıldı ve tüm ölçüm çıktıları `test_sonuclari.log` dosyasına kaydedildi.
 
-![Adım 4 - Log Dosyasına Kayıt](adim4.png)
+![Adım 4 - Log Dosyasına Kayıt](örnek4.png)
 
 ---
 
