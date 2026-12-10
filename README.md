@@ -26,7 +26,7 @@ Sanal diskler üzerinde **1000 adet 1 KB küçük dosya** ve **4.2 GB boyutunda 
 #### Adım 1: WSL2 ve Ubuntu Ortamının Hazırlanması
 WSL2 üzerinde Ubuntu dağıtımının durumu ve sürümü doğrulanarak test ortamı hazırlandı.
 
-![Adım 1 - WSL2 ve Ubuntu Ortamı](adim1.png)
+![Adım 1 - WSL2 ve Ubuntu Ortamı](örnek1.png)
 
 #### Adım 2: Gerekli Paketlerin Kontrolü
 Sanal disklerin biçimlendirilmesi ve süre ölçümleri için `dosfstools`, `ntfs-3g`, `e2fsprogs` ve `bc` paketlerinin kurulu ve güncel olduğu kontrol edildi.
